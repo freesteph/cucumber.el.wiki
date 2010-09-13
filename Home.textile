@@ -1,1 +1,7 @@
-Welcome to the cucumber.el wiki!
+h1. Cucumber mode for Emacs
+
+Welcome to Cucumber mode wiki. Take a look around:
+
+* [[Goals]] of this project
+* [[Installation]] tips
+* How to use [[Snippets]]
