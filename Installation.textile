@@ -1,0 +1,18 @@
+h2. Pre-reqs
+
+Make sure you have "Yasnippet":http://code.google.com/p/yasnippet/ installed and loaded
+
+h2. How to load cucumber mode
+
+Add directory with cucumber mode to load path and something like this should work regardless of
+what your .emacs or emacsd look like, and Emacs version you use. Make sure you also correct
+a path to snippets directory.
+
+<pre>
+(load "cucumber-mode")
+
+;; load bundle snippets
+(yas/load-directory "~/emacsd/bundles/cucumber/snippets")
+
+(add-to-list 'auto-mode-alist '("\\.feature" . feature-mode))
+</pre>
