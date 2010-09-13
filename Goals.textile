@@ -1,0 +1,3 @@
+h2. Goals of Cucumber mode
+
+Make it easier to read and write Cucumber plain text stories for an Emacs head
