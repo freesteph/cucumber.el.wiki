@@ -9,7 +9,7 @@ what your .emacs or emacsd look like, and Emacs version you use. Make sure you a
 a path to snippets directory.
 
 <pre>
-(load "cucumber-mode")
+(load "feature-mode")
 
 ;; load bundle snippets
 (yas/load-directory "~/emacsd/bundles/cucumber/snippets")
