@@ -1,6 +1,6 @@
 h2. Pre-reqs
 
-Make sure you have "Yasnippet":http://code.google.com/p/yasnippet/ installed and loaded
+Make sure you have "Yasnippet":https://github.com/capitaomorte/yasnippet installed and loaded
 
 h2. How to load cucumber mode
 
