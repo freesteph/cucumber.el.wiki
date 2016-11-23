@@ -2,7 +2,7 @@ h1. Cucumber mode for Emacs
 
 Welcome to Cucumber mode wiki. Take a look around:
 
-* Learn what "Cucumber":http://wiki.github.com/aslakhellesoy/cucumber/ is all about
+* Learn what "Cucumber":https://github.com/cucumber/cucumber/wiki/A-Table-Of-Content is all about
 * [[Goals]] of this project
 * [[Installation]] tips
 * How to use [[Snippets]]
